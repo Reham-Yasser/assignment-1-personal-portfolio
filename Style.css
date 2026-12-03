@@ -1,0 +1,315 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial;
+  background: #f3f6fa;
+  padding: 32px 16px;
+}
+
+
+
+.line {
+  border: none; 
+  border-top: 2px solid #dbeaf7;
+}
+
+
+.Container {
+  width: 90%;
+  margin: 0 auto;
+  background: #1a4a7d;
+  text-align: center;
+  padding: 70px;
+  border-radius: 24px;
+}
+
+
+.defination {
+  color: #fff;
+  padding-bottom: 30px;
+}
+
+h1.defination {
+  font-size: 48px;
+}
+
+/* "Full-Stack Developer" */
+.bg-normal {
+  color: #b9dcff;
+  font-size: 30px;
+  font-weight: normal;
+  margin: 16px 0 32px;
+  padding-bottom: 30px;
+}
+
+/* holds the 4 links in a row */
+.center {
+  justify-content: center;
+}
+
+
+.list-format {
+  text-decoration: none;
+  font-size: 20px;
+  padding: 12px 19px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.card-title {
+  font-size: 34px;
+  margin-top: 0px;
+  margin-bottom: 20px;
+  color: #1a4a7d;
+}
+
+.card-style {
+  background-color: white;
+  border-radius: 25px;
+  width: 90%;
+  margin: 20px auto;
+  padding: 50px;
+}
+
+
+/* About Style Part  */
+
+
+.about-card {
+  margin-top: 30px;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.about-content {
+  display: inline-block;
+  vertical-align: middle;
+  width: 70%;
+  margin-left: 30px;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.about-card img {
+  width: 180px;
+  height: 180px;
+  display: inline-block;
+  vertical-align: middle;
+  margin: auto;
+  border-radius: 100px;
+}
+
+.about-content a {
+  display: block;
+  text-decoration: none;
+  width: fit-content;
+  font-size: 20px;
+  font-weight: initial;
+  color: white;
+  padding: 20px 20px;
+  border-radius: 20px;
+  background: #1a4a7d;
+  border: solid #1a4a7d;
+  border-left: 0px;
+  margin-top: 30px;
+  font-weight: 100;
+}
+
+.about-content span {
+  color: #0b63ad;
+  font-weight: bold;
+}
+
+.about-content p {
+  color: #4a5666;
+  font-size: 25px;
+  font-weight: normal;
+  line-height: 2;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+
+
+
+
+
+/* Skills Style Part */
+
+.main-skillsp {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.tec-style h5 {
+  font-size: 25px;
+  color: #0b63ad;
+  padding-top: 7px;
+}
+
+.tec-style p {
+  font-size: 18px;
+  font-weight: normal;
+  padding-top: 25px;
+  color: #222b36;
+}
+
+.skills-section {
+  padding-top: 20px;
+}
+
+.tec-style {
+  background-color: #f7faff;
+  width: calc(90% / 4);
+  height: 150px;
+  text-align: left;
+  float: left;
+  margin: 10px 15px;
+  border-radius: 20px;
+  padding: 20px 20px;
+  padding-bottom: 20px;
+  border: 1px solid #e3edf8;
+}
+
+
+
+
+/* Experince Style Part */
+
+.logo-box {
+  display: inline-block;
+  vertical-align: middle;
+}
+.logo {
+  width: 100px;
+  height: 100px;
+  margin: 30px;
+  border-radius: 20px;
+  border: 1px solid #d3e6f8;
+  background-color: #d3e6f8;
+}
+
+.exp-section {
+  border: 1px solid #e3edf8;
+  border-left: 5px solid #0b63ad;
+  margin: 30px auto;
+  width: 100%;
+  padding: 28px 32px;
+  float: left;
+  background-color: #f7faff;
+  border-radius: 20px;
+}
+
+.exp-content {
+  display: inline-block;
+  vertical-align: middle;
+  width: 80%;
+}
+
+.exp-content h3 {
+  font-size: 20px;
+  color: #222b36;
+  margin-top: 4px;
+}
+
+.exp-content h4 {
+  font-size: 17px;
+  color: #0b63ad;
+  margin: 14px 0 10px;
+}
+
+.exp-content h5 {
+  font-size: 16px;
+  font-weight: normal;
+  color: #222b36;
+}
+
+.exp-section p {
+  font-size: 15px;
+}
+
+.exp-desc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222b36;
+}
+
+
+
+
+
+/* Contact Style Part */
+
+
+.contact-card {
+  background-color: #1a4a7d;
+  border-radius: 25px;
+  width: 90%;
+  margin: 20px auto;
+  padding: 50px;
+}
+
+.contact-line {
+  border: none;
+  border-top: 2px solid;
+  margin: 20px 0 36px;
+  background-color: #d3e6f8;
+}
+
+.contact-card h2,
+h4,
+a {
+  color: white;
+}
+
+.contact-card h4 {
+  margin-top: 20px;
+  margin-bottom: 40px;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.contact-card a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: normal;
+  padding: 15px 18px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  margin-right: 10px;
+}
+
+
+
+
+/* Footer Style Part */
+
+
+.footer-style {
+  width: 90%;
+  margin: 0 auto;
+  background: #061f3a;
+  text-align: center;
+  padding: 40px;
+  border-radius: 24px;
+}
+
+.footer-style h5 {
+  color: white;
+  font-size: 20px;
+}
+
+.footer-style span {
+  color: #70aad9;
+  font-weight: bold;
+  font-size: 20px;
+}
